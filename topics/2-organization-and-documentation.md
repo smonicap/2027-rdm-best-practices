@@ -25,6 +25,13 @@ The following video demonstrates each of the steps outlined below in text.
 <iframe height="416" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false"></iframe>
 [View original here.](https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false) -->
 
+## Lesson Video - Organizing and Documenting Data
+The following video demonstrates each of the steps outlined below in text.
+
+<iframe height="420" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/e36f94a4-f6b3-4c92-8113-1aff9ec77fed/public?autoplay=false&automute=false"></iframe>
+[View original here.](https://echo360.ca/media/e36f94a4-f6b3-4c92-8113-1aff9ec77fed/public?autoplay=false&automute=false)
+[Download transcript here.](../assets/docs/Section5_Transcript.pdf)
+
 ## Organize and Document your Data
 <img src="../assets/img/lessons/cat2.png" alt="A category icon turning into two cats" width="40%" align=right style="display: block; margin: 10px; border-radius: 30px">
 Raw data isn't easy to understand and re-use. Raw numbers in a spreadsheet can be hard to interpret, and variable names might have abbreviations that make it hard for others to understand what it truly is *(What did you mean when you made this column "cat2"? [Did it mean cat, category, or something else?](https://medium.com/@samanthaming/bad-variable-names-to-avoid-%EF%B8%8F-bbab6614f36))*. 
@@ -163,6 +170,20 @@ Codebooks
 ### Try this quick quiz - what should go in a README file?
 
 <iframe src="https://h5pstudio.ecampusontario.ca/h5p/57141/embed" width="672" height="408" frameborder="0" allowfullscreen="allowfullscreen"></iframe><script src="https://h5pstudio.ecampusontario.ca/modules/contrib/h5p/vendor/h5p/h5p-core/js/h5p-resizer.js" charset="UTF-8"></script>
+
+<div class="comprehension-check" style="border: 1px solid #d0d7de; border-left: 5px solid #7a003c; border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; background-color: #f8f9fa;">
+
+<p style="margin: 0 0 0.5rem 0; font-weight: bold; color: #7a003c;">Comprehension Check</p>
+
+<p style="margin: 0 0 1rem 0;">Access McMaster’s Data Management Plan Database, locate the Data Management Plan for <em>Women’s Print History Project (1750-1830)</em>, and assess its strengths and weaknesses as you answer the following:</p>
+
+<div style="margin: 0 0 0.5rem 0;">
+  <div style="padding: 0.45rem 0.7rem; margin-bottom: 0.4rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>1.</strong> How is the research data organized?</div>
+  <div style="padding: 0.45rem 0.7rem; margin-bottom: 0.4rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>2.</strong> Is the research data organized and documented consistently, efficiently, and effectively? Why or why not?</div>
+  <div style="padding: 0.45rem 0.7rem; margin-bottom: 0.4rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>3.</strong> What systems or software does the plan use to manage its research data?</div>
+</div>
+
+</div>
 
 ## Key Points / Summary
 
