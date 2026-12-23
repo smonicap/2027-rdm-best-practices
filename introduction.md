@@ -25,6 +25,13 @@ Add, edit, or remove any content below for the workshop in question.
 <!-- If your page has a video to go along with it, put it here. -->
 <!-- <iframe height="416" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false"></iframe>
 [View original here.](https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false) -->
+## Lesson Video
+You can complete this module either by watching the video or by reading the instructions below. Both options cover the same material, so feel free to choose whichever works best for you!
+
+<!-- Place iframe of video here -->
+<iframe height="420" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a789dfaa-050b-4c9c-8af0-709bbdbacef6/public?autoplay=false&automute=false"></iframe>
+[View original here.](https://echo360.ca/media/a789dfaa-050b-4c9c-8af0-709bbdbacef6/public?autoplay=false&automute=false)
+[Download transcript here.](../assets/docs/Section2_Transcript.pdf)
 
 <!-- If your page has slides/PDFs/worksheets to go along with it, put it here. -->
 <!-- <embed width="100%" height="466" src="assets/docs/examplePDF.pdf" style="border:none;">
@@ -193,62 +200,29 @@ This leaves Dave with two options:
 ### What could Dave do better in the future?
 Offer a suggestion for how he could implement each of the following steps to safeguard his research data.
 
-<div markdown="1" style="display: grid; column-gap: 10px; align-items: center">
+<div class="comprehension-check" style="border: 1px solid #d0d7de; border-left: 5px solid #7a003c; border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; background-color: #f8f9fa;">
 
-<div markdown="1" style="display: grid; column-gap: 10px; align-items: center; grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1; grid-template-columns: [first] 15% [line2] auto [end];">
-<img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" src="assets/img/introduction/dmp-icon.png" alt="Data Management Plans (DMPs) a game plan with a pointed line moving towards an O between two Xs" width="80%">
-<div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
-<p markdown="1" style="margin-bottom: 0px">**1)**&nbsp; Dave could **[make a plan for his data](topics/1-dmp.md)**.</p>
-<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
-<summary>Show answer</summary>
+<p style="margin: 0 0 0.5rem 0; font-weight: bold; color: #7a003c;">Comprehension Check</p>
 
-- A data management plan could help Dave avoid duplication of research and increase the use of existing data.
-- It can also save time and resources.
+<p style="margin: 0 0 1rem 0;">Access McMaster’s Data Management Plan Database, locate the Data Management Plan for <em>Understanding and Designing Social Media for Civil Engagement</em>, and answer the following question:</p>
 
+<p style="margin: 0 0 0.75rem 0; font-weight: bold;">Question 1: Which individual, faculty, or institution is responsible for maintaining adherence to the plan?</p>
+
+<div style="margin: 0 0 1rem 0;">
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>A)</strong> Marie Campion</div>
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>B)</strong> University College Dublin</div>
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>C)</strong> IIT Lewis College of Human Sciences</div>
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>D)</strong> Libby Hemphill</div>
+</div>
+
+<details style="background: #ffffff; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.6rem 0.9rem;">
+  <summary style="cursor: pointer; font-weight: bold;">🔍 View Answer</summary>
+  <div markdown="1" style="margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid #eaeef2;">
+
+**Correct Answer:** D — Libby Hemphill
+
+  </div>
 </details>
-</div>
-</div>
-
-<div markdown="1" style="display: grid; column-gap: 10px; align-items: center; grid-column-start: 1; grid-row-start: 2; grid-column-end: 1; grid-row-end: 2; grid-template-columns: [first] 15% [line2] auto [end];">
-<img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" alt="Organize and Document - writing with a pencil" src="assets/img/introduction/document-icon.png" width="80%">
-<div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
-<p markdown="1" style="margin-bottom: 0px">**2)**&nbsp; Dave could **[organize and document](topics/2-organization-and-documentation.md)** his data consistently.</p>
-<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
-<summary>Show answer</summary>
-
-- It would help Dave remember what he does.
-
-</details>
-</div>
-</div>
-
-<div markdown="1" style="display: grid; column-gap: 10px; align-items: center; grid-column-start: 1; grid-row-start: 3; grid-column-end: 1; grid-row-end: 3; grid-template-columns: [first] 15% [line2] auto [end];">
-<img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" src="assets/img/introduction/backup-icon.png" alt="Storage and Security - a folder with a circular backup arrow on it" width="80%">
-<div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
-<p markdown="1" style="margin-bottom: 0px">**3)**&nbsp; Dave could **[store and backup](topics/3-security-and-storage.md)** his data securely.</p>
-<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
-<summary>Show answer</summary>
-
-- Backing-up his data would prevent data loss.  
-- Securing data would protect research participants.
-
-</details>
-</div>
-</div>
-
-<div markdown="1" style="display: grid; column-gap: 10px; align-items: center; grid-column-start: 1; grid-row-start: 4; grid-column-end: 1; grid-row-end: 4; grid-template-columns: [first] 15% [line2] auto [end];">
-<img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" src="assets/img/introduction/share-icon.png" alt="Publish - an arrow going upwards and to the left - sharing out" width="80%">
-<div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
-<p markdown="1" style="margin-bottom: 0px">**4)**&nbsp; Dave could make sure his data is ready for **[archiving and sharing](topics/4-publishing.md)**.</p>
-<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
-<summary>Show answer</summary>
-
-- Getting his data ready would help meet funder and journal requirements.
-- This would also increase visibility and citation credits.
-
-</details>
-</div>
-</div>
 
 </div>
 
