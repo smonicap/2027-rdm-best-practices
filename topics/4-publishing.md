@@ -25,6 +25,13 @@ The following video demonstrates each of the steps outlined below in text.
 <iframe height="416" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false"></iframe>
 [View original here.](https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false) -->
 
+## Lesson Video - Archiving and Sharing
+The following video demonstrates each of the steps outlined below in text.
+
+<iframe height="420" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a0c3a35a-98e9-4896-ac34-8c9212c17ca4/public?autoplay=false&automute=false"></iframe>
+[View original here.](https://echo360.ca/media/a0c3a35a-98e9-4896-ac34-8c9212c17ca4/public?autoplay=false&automute=false)
+[Download transcript here.](../assets/docs/Section7_Transcript.pdf)
+
 ## Publishing Data
 
 What do you plan to do with your data once your project is finished and your research has been published? How will you ensure that your data remains accessible (to you and others) in the long-term? Consider the advantages of publishing your datasets in an online repository for preservation and sharing.
@@ -300,6 +307,16 @@ You can access MacSphere by going to [macsphere.mcmaster.ca/](https://macsphere.
 - There are thousands of data repositories - RDM services can help you decide.
 - Data should be shared in sustainable file formats, with a clear license and documentation.
 - Connect your publication, dataset, and yourself through DOIs, ORCIDs, and other persistent identifiers. Graduate students should share data in McMaster Dataverse and connect it to their thesis in MacSphere. 
+
+<div class="comprehension-check" style="border: 1px solid #d0d7de; border-left: 5px solid #7a003c; border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; background-color: #f8f9fa;">
+
+<p style="margin: 0 0 0.5rem 0; font-weight: bold; color: #7a003c;">Comprehension Check</p>
+
+<p style="margin: 0 0 1rem 0;">Complete the following quiz to demonstrate your mastery of the information covered in this module:</p>
+
+<a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=B2M3RCm0rUKMJSjNSW9HcgnYn5K4fIxDk7z2v_ZuozpUNU9aRVZPWVowRU1EUDdKQkxCOERIRlRKVy4u&route=shorturl" style="display: inline-block; padding: 0.45rem 0.9rem; background-color: #7a003c; color: #ffffff; text-decoration: none; border-radius: 5px; font-weight: bold;">Access the quiz</a>
+
+</div>
 
 ## Additional Resources
 
