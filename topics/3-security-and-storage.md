@@ -25,6 +25,13 @@ The following video demonstrates each of the steps outlined below in text.
 <iframe height="416" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false"></iframe>
 [View original here.](https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false) -->
 
+## Lesson Video - Store & Back up Data Securely
+The following video demonstrates each of the steps outlined below in text.
+
+<iframe height="420" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/4d929228-dbd1-43ea-a32b-204425bc56e2/public?autoplay=false&automute=false"></iframe>
+[View original here.](https://echo360.ca/media/4d929228-dbd1-43ea-a32b-204425bc56e2/public?autoplay=false&automute=false)
+[Download transcript here.](../assets/docs/Section6_Transcript.pdf)
+
 ## Even cautious people can lose data. 
 <img src="../assets/img/lessons/research-security.png" alt="research locked in a cage" width="40%" align=right style="display: block; margin: 10px; border-radius: 30px">
 <i>Dr. X leads a large, well-funded lab that conducts multiple expansive research projects. Because the lab is so busy, Dr. X and their team also receive many emails every day. Although they have taken some IT training, one of them clicks a link in a carefully-worded email and their research system becomes infected. All of Dr. X’s critical research files are encrypted; locked down until the university pays a ransom. <br>Depending on how well Dr. X’s research is backed up, they could be facing an impossible decision: lose years of research...or pay up.</i>
@@ -127,6 +134,32 @@ For more tips on data privacy, check out our [Data Privacy Best Practices](https
 ### Try this quick quiz - Try and guess which of the following practices for storing, securing, and backing up data are <u>true</u> or <u>false</u>?
 
 <iframe src="https://h5pstudio.ecampusontario.ca/h5p/57143/embed" width="672" height="256" frameborder="0" allowfullscreen="allowfullscreen"></iframe><script src="https://h5pstudio.ecampusontario.ca/modules/contrib/h5p/vendor/h5p/h5p-core/js/h5p-resizer.js" charset="UTF-8"></script>
+
+<div class="comprehension-check" style="border: 1px solid #d0d7de; border-left: 5px solid #7a003c; border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; background-color: #f8f9fa;">
+
+<p style="margin: 0 0 0.5rem 0; font-weight: bold; color: #7a003c;">Comprehension Check</p>
+
+<p style="margin: 0 0 1rem 0;">Access McMaster’s <a href="https://rdm.mcmaster.ca/finder">Research Data Storage Finder</a> tool, and input the following example information into the research data storage questionnaire (1. Low risk level data, 2. data storage for archival and open data sharing, 3. public collaboration, 4. accessing data from a laptop/desktop computer, 5. under 100 GB of data needed for storage) and answer the questions below.</p>
+
+<p style="margin: 0 0 0.75rem 0; font-weight: bold;">Question 1: For data in this case-study, which five of the seventeen data storage providers can you select for comparison?</p>
+
+<div style="margin: 0 0 1rem 0;">
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>A)</strong> Federated Research Data Repository (FRDR), Github, McMaster Dataverse, McMaster based custom solution, Open Science Framework (OSF)</div>
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>B)</strong> CSU Research Computing Cluster, CSU Server, McMaster Dataverse, McMaster based custom solution, Open Science Framework (OSF)</div>
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>C)</strong> Federated Research Data Repository (FRDR), Github, MacDrive, MacDrive with Encrypted Data, Open Science Framework (OSF)</div>
+  <div style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>D)</strong> Github, MacDrive, McMaster Dataverse, McMaster based custom solution, Open Science Framework (OSF)</div>
+</div>
+
+<details style="background: #ffffff; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.6rem 0.9rem;">
+  <summary style="cursor: pointer; font-weight: bold;">🔍 View Answer</summary>
+  <div markdown="1" style="margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid #eaeef2;">
+
+**Correct Answer:** A — Federated Research Data Repository (FRDR), Github, McMaster Dataverse, McMaster based custom solution, Open Science Framework (OSF)
+
+  </div>
+</details>
+
+</div>
 
 ## Key Points / Summary
 
