@@ -191,6 +191,7 @@ This leaves Dave with two options:
 - Publish what he can, even though the explanatory and statistical power of the study has been reduced.
 
 ### What could Dave do better in the future?
+Offer a suggestion for how he could implement each of the following steps to safeguard his research data.
 
 <div markdown="1" style="display: grid; column-gap: 10px; align-items: center">
 
@@ -198,10 +199,13 @@ This leaves Dave with two options:
 <img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" src="assets/img/introduction/dmp-icon.png" alt="Data Management Plans (DMPs) a game plan with a pointed line moving towards an O between two Xs" width="80%">
 <div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
 <p markdown="1" style="margin-bottom: 0px">**1)**&nbsp; Dave could **[make a plan for his data](topics/1-dmp.md)**.</p>
-  <div markdown="1" style="margin-left: 25px; margin-top: 0px">
-  - A data management plan could help Dave avoid duplication of research and increase the use of existing data.
-  - It can also save time and resources.
-  </div>
+<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
+<summary>Show answer</summary>
+
+- A data management plan could help Dave avoid duplication of research and increase the use of existing data.
+- It can also save time and resources.
+
+</details>
 </div>
 </div>
 
@@ -209,9 +213,12 @@ This leaves Dave with two options:
 <img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" alt="Organize and Document - writing with a pencil" src="assets/img/introduction/document-icon.png" width="80%">
 <div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
 <p markdown="1" style="margin-bottom: 0px">**2)**&nbsp; Dave could **[organize and document](topics/2-organization-and-documentation.md)** his data consistently.</p>
-  <div markdown="1" style="margin-left: 25px; margin-top: 0px">
-  - It would help Dave remember what he does.
-  </div>
+<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
+<summary>Show answer</summary>
+
+- It would help Dave remember what he does.
+
+</details>
 </div>
 </div>
 
@@ -219,10 +226,13 @@ This leaves Dave with two options:
 <img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" src="assets/img/introduction/backup-icon.png" alt="Storage and Security - a folder with a circular backup arrow on it" width="80%">
 <div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
 <p markdown="1" style="margin-bottom: 0px">**3)**&nbsp; Dave could **[store and backup](topics/3-security-and-storage.md)** his data securely.</p>
-  <div markdown="1" style="margin-left: 25px; margin-top: 0px">
-  - Backing-up his data would prevent data loss.  
-  - Securing data would protect research participants.
-  </div>
+<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
+<summary>Show answer</summary>
+
+- Backing-up his data would prevent data loss.  
+- Securing data would protect research participants.
+
+</details>
 </div>
 </div>
 
@@ -230,10 +240,13 @@ This leaves Dave with two options:
 <img style="grid-column-start: 1; grid-row-start: 1; grid-column-end: 1; grid-row-end: 1" src="assets/img/introduction/share-icon.png" alt="Publish - an arrow going upwards and to the left - sharing out" width="80%">
 <div style="grid-column-start: 2; grid-row-start: 1; grid-column-end: 2; grid-row-end: 1" markdown="1">
 <p markdown="1" style="margin-bottom: 0px">**4)**&nbsp; Dave could make sure his data is ready for **[archiving and sharing](topics/4-publishing.md)**.</p>
-  <div markdown="1" style="margin-left: 25px; margin-top: 0px">
-  - Getting his data ready would help meet funder and journal requirements.
-  - This would also increase visibility and citation credits.
-  </div>
+<details markdown="1" style="margin-left: 25px; margin-top: 5px;">
+<summary>Show answer</summary>
+
+- Getting his data ready would help meet funder and journal requirements.
+- This would also increase visibility and citation credits.
+
+</details>
 </div>
 </div>
 
