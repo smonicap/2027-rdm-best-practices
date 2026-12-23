@@ -32,8 +32,14 @@ The following video demonstrates each of the steps outlined below in text.
 
 <iframe height="416" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false"></iframe>
 [View original here.](https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false) -->
+## Lesson Video - What Goes into a Data Management Plan
+The following video demonstrates each of the steps outlined below in text.
 
+<iframe height="420" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/901bd3d0-3dc4-4cd8-bd58-071b6f7beed2/public?autoplay=false&automute=false"></iframe>
+[View original here.](https://echo360.ca/media/901bd3d0-3dc4-4cd8-bd58-071b6f7beed2/public?autoplay=false&automute=false)
+[Download transcript here.](../assets/docs/Section4_Transcript.pdf)
 <!-- Text content format for your lessons if you don't want to rely on videos, or want to provide another format of learning consumption. -->
+
 ## What is a Data Management Plan?
 
 A Data Management Plan (DMP) is a living document describing your plan for how you will manage your research data. As a living document, this will be something you'll work with as you go through your research process and adapt as things change during your research. 
