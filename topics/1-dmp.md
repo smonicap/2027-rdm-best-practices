@@ -129,6 +129,32 @@ McMaster RDM Services has developed a "McMaster General Purpose DMP Template" wh
 
 We also offer a full workshop on Data Management Plans and using DMP Assistant. You can find that here: <https://scds.github.io/intro-rdm/dmp.html>.
 
+<div class="comprehension-check" style="border: 1px solid #d0d7de; border-left: 5px solid #7a003c; border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; background-color: #f8f9fa;">
+
+<p style="margin: 0 0 0.5rem 0; font-weight: bold; color: #7a003c;">Comprehension Check</p>
+
+<p style="margin: 0 0 1rem 0;">Access McMaster’s Data Management Plan Database, locate the Data Management Plan for <em>Understanding and Designing Social Media for Civil Engagement</em>, and answer the following question:</p>
+
+<p style="margin: 0 0 0.75rem 0; font-weight: bold;">Question 1: Which individual, faculty, or institution is responsible for maintaining adherence to the plan?</p>
+
+<ul style="list-style: none; padding-left: 0; margin: 0 0 1rem 0;">
+  <li style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>A)</strong> Marie Campion</li>
+  <li style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>B)</strong> University College Dublin</li>
+  <li style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>C)</strong> IIT Lewis College of Human Sciences</li>
+  <li style="padding: 0.35rem 0.6rem; margin-bottom: 0.35rem; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 5px;"><strong>D)</strong> Libby Hemphill</li>
+</ul>
+
+<details style="background: #ffffff; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.6rem 0.9rem;">
+  <summary style="cursor: pointer; font-weight: bold;">🔍 View Answer</summary>
+  <div markdown="1" style="margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid #eaeef2;">
+
+**Correct Answer:** D — Libby Hemphill
+
+  </div>
+</details>
+
+</div>
+
 <!-- Summarize your learning objectives here. It acts as a reminder to the learner about what they just learned, as well as a checklist for you to make sure you covered everything you wished to cover. -->
 ## Key Points / Summary
 
