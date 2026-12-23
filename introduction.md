@@ -25,7 +25,7 @@ Add, edit, or remove any content below for the workshop in question.
 <!-- If your page has a video to go along with it, put it here. -->
 <!-- <iframe height="416" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false"></iframe>
 [View original here.](https://echo360.ca/media/a65689c0-c35c-4f33-9c12-f0ac97883f54/public?autoplay=false&automute=false) -->
-## Lesson Video
+## Lesson Video - What is Research Data Management?
 You can complete this module either by watching the video or by reading the instructions below. Both options cover the same material, so feel free to choose whichever works best for you!
 
 <!-- Place iframe of video here -->
@@ -38,21 +38,6 @@ You can complete this module either by watching the video or by reading the inst
 [Download slides here.](assets/docs/examplePDF.pdf) -->
 
 <!-- Below the video/slides, this is where you put the text version of the page. -->
-
-## Do I even have research data to manage? 
-<img src="assets/img/introduction/ResearchData.png" alt="Different Data types in a thought bubble - sound, images, video, code, and more" width="40%" align=right style="display: block; margin: 10px; border-radius: 30px">
-If your research involves biological samples or survey results, you may feel fairly confident you're working with research data. 
-
-But what if your research is rooted in creative practice? What if you're looking for the specific heat of a material under a magnetic field? What if you work with archives or texts by other scholars? What if you're working on an industry-sponsored initiative? 
-
-Research data and research materials can look very different in different fields. According to the [Tri-Agency RDM Policy FAQs](https://science.gc.ca/site/science/en/interagency-research-funding/policies-and-guidelines/research-data-management/tri-agency-research-data-management-policy-frequently-asked-questions#1c): 
-
-"Research data are data that are used as primary sources to support technical or scientific enquiry, research, scholarship, or creative practice, and that are used as evidence in the research process and/or are commonly accepted in the research community as necessary to validate research findings and results."
-
-Data can take many different forms, depending on the kind of research work you're undertaking. If you can use it as a building block to come up with new knowledge or understanding, it could qualify as research data. Research data inform findings or contributions that are then shared through research outputs: publications, knowledge translations, projects, and more. 
-
-### Try this quick quiz - which of the following examples could count as research data?
-<iframe src="https://h5pstudio.ecampusontario.ca/h5p/57134/embed" width="993" height="642" frameborder="0" allowfullscreen="allowfullscreen"></iframe><script src="https://h5pstudio.ecampusontario.ca/modules/contrib/h5p/vendor/h5p/h5p-core/js/h5p-resizer.js" charset="UTF-8"></script>
 
 ## What is Research Data Management?
 
@@ -129,6 +114,29 @@ Have you thought about how vulnerable your data might be?
 - Not only will documentation help you understand your own data down the line, but it will also help others understand your data. 
 
 </div>
+
+## Lesson Video - What Counts as “Research Data"
+The following video demonstrates each of the steps outlined below in text.
+
+<iframe height="420" width="100%" allowfullscreen frameborder=0 src="https://echo360.ca/media/dcc41106-7731-4281-8dfd-c1cfd4a497a9/public?autoplay=false&automute=false"></iframe>
+
+[View original here.](https://echo360.ca/media/dcc41106-7731-4281-8dfd-c1cfd4a497a9/public?autoplay=false&automute=false)
+[Download transcript here.](../assets/docs/Section3_Transcript.pdf)
+
+## Do I even have research data to manage? 
+<img src="assets/img/introduction/ResearchData.png" alt="Different Data types in a thought bubble - sound, images, video, code, and more" width="40%" align=right style="display: block; margin: 10px; border-radius: 30px">
+If your research involves biological samples or survey results, you may feel fairly confident you're working with research data. 
+
+But what if your research is rooted in creative practice? What if you're looking for the specific heat of a material under a magnetic field? What if you work with archives or texts by other scholars? What if you're working on an industry-sponsored initiative? 
+
+Research data and research materials can look very different in different fields. According to the [Tri-Agency RDM Policy FAQs](https://science.gc.ca/site/science/en/interagency-research-funding/policies-and-guidelines/research-data-management/tri-agency-research-data-management-policy-frequently-asked-questions#1c): 
+
+"Research data are data that are used as primary sources to support technical or scientific enquiry, research, scholarship, or creative practice, and that are used as evidence in the research process and/or are commonly accepted in the research community as necessary to validate research findings and results."
+
+Data can take many different forms, depending on the kind of research work you're undertaking. If you can use it as a building block to come up with new knowledge or understanding, it could qualify as research data. Research data inform findings or contributions that are then shared through research outputs: publications, knowledge translations, projects, and more. 
+
+### Try this quick quiz - which of the following examples could count as research data?
+<iframe src="https://h5pstudio.ecampusontario.ca/h5p/57134/embed" width="993" height="642" frameborder="0" allowfullscreen="allowfullscreen"></iframe><script src="https://h5pstudio.ecampusontario.ca/modules/contrib/h5p/vendor/h5p/h5p-core/js/h5p-resizer.js" charset="UTF-8"></script>
 
 ### Lost Laptops and Hard Drives
 
